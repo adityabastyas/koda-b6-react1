@@ -1,10 +1,16 @@
 import { createRoot } from "react-dom/client";
+import "./assets/css/style.css";
 
 const el = document.getElementById("root");
 const root = createRoot(el);
 
-function Box() {
-  return <div>Hello World</div>;
+function Hello() {
+  return (
+    <div className='box'>
+      <div className='hello'>Hello World</div>
+      <div className='name'>Hello Adit</div>
+    </div>
+  );
 }
 
-root.render(<Box />);
+root.render(<Hello />);
